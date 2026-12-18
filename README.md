@@ -44,7 +44,7 @@ spendoptix-inventory-explorer/
 ### 1. Clone the repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone https://github.com/kamkshi-0702/spendoptix-inventory-explorer.git
 cd spendoptix-inventory-explorer
 ```
 
